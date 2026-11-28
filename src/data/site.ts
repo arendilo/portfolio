@@ -26,9 +26,9 @@ export const site = {
       "What I care about: Building things that feel warm and human, even when they're technical, clean interfaces, thoughtful code, and honest storytelling.",
     ],
     stickers: ["UI/UX design", "Frontend development", "Graphic design", "Songwriting"],
-    portrait: "/images/about/portrait.webp",
+    portrait: "/images/about/portrait1.png",
     portraitAlt: "Portrait of Earendilo",
-    pixel: "/images/about/pixel-me.webp",
+    pixel: "/images/about/portrait2.png",
     pixelAlt: "Pixel art avatar of Earendilo",
   },
   contact: {
