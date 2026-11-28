@@ -5,26 +5,23 @@
     --olive: #279c76;
     --line: #d9dcd4;
     color: var(--ink);
-    background: #8c8f89;
-    background-image:
-      linear-gradient(#ffffff45 1px, transparent 1px),
-      linear-gradient(90deg, #ffffff45 1px, transparent 1px);
-    background-size: 48px 48px;
+    background: var(--paper);
+    background-image: none;
   }
   body {
     min-width: 320px;
-    padding: 24px;
+    padding: 0;
   }
 }
 
 /* A single sheet of ruled paper holds every page of the portfolio. */
 .site {
-  max-width: 1440px;
-  margin: 0 auto;
-  border: 1px solid #fff;
+  max-width: none;
+  margin: 0;
+  border: 0;
   background-color: var(--paper);
   background-image: repeating-linear-gradient(transparent 0 27px, #333f3013 27px 28px);
-  box-shadow: 0 10px 45px #2223;
+  box-shadow: none;
 }
 .header {
   max-width: none;
@@ -343,9 +340,11 @@
   margin-top: 40px;
 }
 .studio-polaroid img {
+  display: block;
   width: 100%;
-  height: 210px;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
+  filter: saturate(0.7);
 }
 .studio-polaroid > span {
   display: block;
@@ -805,7 +804,7 @@ h2 em {
 }
 @media (max-width: 1000px) {
   body {
-    padding: 16px;
+    padding: 0;
   }
   .header {
     padding: 0 16px;
@@ -838,7 +837,7 @@ h2 em {
 }
 @media (max-width: 700px) {
   body {
-    padding: 9px;
+    padding: 0;
   }
   .header {
     padding: 12px 15px 0;
@@ -945,14 +944,34 @@ h2 em {
     top: 285px;
   }
   .about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     grid-template-columns: 1fr;
     padding: 50px 0 55px;
     gap: 25px;
+    text-align: center;
+  }
+  .about-copy {
+    display: contents;
+  }
+  .about-copy > .eyebrow {
+    order: 1;
+  }
+  .about-copy .boxed-title {
+    order: 3;
+  }
+  .about-copy > p {
+    order: 4;
+    width: 100%;
   }
   .about-art {
     max-width: 150px;
     order: 2;
     margin: 15px auto 0;
+  }
+  .skill-stickers {
+    order: 5;
   }
   .about-frame img {
     height: 135px;
